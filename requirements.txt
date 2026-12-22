@@ -1,0 +1,30 @@
+# Python 3.10. Versions are those of the environment that produced the released results.
+
+# Pipeline: retrieval, context building, LLM calls
+numpy==2.2.6
+sentence-transformers==5.3.0
+torch==2.11.0
+transformers==5.4.0
+huggingface_hub==1.8.0
+python-dotenv==1.2.2
+tree-sitter==0.20.1
+tree-sitter-languages==1.10.2
+tqdm==4.67.3
+
+# Simulated frameworks run in Python (SimPy; ns.py is vendored under pipeline/runtime/nspy)
+simpy==4.1.2
+
+# Reference-code similarity (Table 10)
+pandas==2.3.3
+sacrebleu==2.6.0
+rouge-score==0.1.2
+bert-score==0.3.13
+python-Levenshtein==0.27.3
+nltk==3.9.4
+networkx==3.4.2
+dpu-utils==0.6.1
+typed-ast==1.5.4
+docopt==0.6.2
+
+# Figures
+matplotlib==3.10.8

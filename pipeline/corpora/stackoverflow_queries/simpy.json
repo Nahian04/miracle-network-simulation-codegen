@@ -1,0 +1,20 @@
+{
+  "framework": "simpy",
+  "tagged": "simpy",
+  "pagesize": 12,
+  "max_chunks": 50,
+  "queries": [
+    "simpy resource queue",
+    "simpy environment process timeout",
+    "simpy store container",
+    "simpy priority resource",
+    "simpy preemptive resource",
+    "simpy event interrupt",
+    "simpy simulation network",
+    "simpy packet simulation",
+    "simpy server client simulation",
+    "simpy monitoring events",
+    "simpy run until",
+    "simpy random arrivals"
+  ]
+}

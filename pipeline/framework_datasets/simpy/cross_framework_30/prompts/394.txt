@@ -1,0 +1,1 @@
+Create a simple TCP connection simulation between two nodes over a point-to-point link in Python SimPy. Set the data rate to 5 Mbps, the delay to 10 ms, and introduce a 0.1 packet loss probability. One node should act as a TCP server, and the other as a TCP client, sending packets for 10 seconds. Print the number of sent, received, and dropped packets.

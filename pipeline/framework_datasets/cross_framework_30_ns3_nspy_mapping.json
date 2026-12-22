@@ -1,0 +1,308 @@
+{
+  "dataset_name": "cross_framework_30",
+  "source_framework": "ns3",
+  "target_framework": "nspy",
+  "description": "Side-by-side mapping of matched ns-3 prompts and ns.py conversions for the 30-case cross-framework subset.",
+  "cases": [
+    {
+      "case_id": "254",
+      "difficulty": "introductory",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/254.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/254.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/p2p/254.txt",
+      "ns3_prompt": "Generate a simple NS-3 C++ simulation script that sets up a basic point-to-point network with two nodes. The connection should have a bandwidth of 5 Mbps and a delay of 2 ms. Configure the nodes with an IPv4 address range of 192.168.1.0/24. One node should run a UDP echo server on port 9, while the other node should send a single packet of 1024 bytes to the server. The simulation should run for 10 seconds.",
+      "nspy_prompt": "Generate a simple Python ns.py simulation script that sets up a basic point-to-point network with two nodes. The connection should have a bandwidth of 5 Mbps and a delay of 2 ms. Configure the nodes with an IPv4 address range of 192.168.1.0/24. One node should run a UDP echo server on port 9, while the other node should send a single packet of 1024 bytes to the server. The simulation should run for 10 seconds."
+    },
+    {
+      "case_id": "266",
+      "difficulty": "introductory",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/266.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/266.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/p2p/266.txt",
+      "ns3_prompt": "Generate an NS-3 C++ simulation script for a simple Point-to-Point (P2P) network with two nodes. The nodes should be connected via a P2P link with a data rate of 5 Mbps and a propagation delay of 2 milliseconds. Each node should have a unique IPv4 address in the 10.1.1.0/24 subnet. The second node should run a UDP echo server on port 9, while the first node acts as a client sending five packets of 512 bytes each. The simulation should run for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script for a simple Point-to-Point (P2P) network with two nodes. The nodes should be connected via a P2P link with a data rate of 5 Mbps and a propagation delay of 2 milliseconds. Each node should have a unique IPv4 address in the 10.1.1.0/24 subnet. The second node should run a UDP echo server on port 9, while the first node acts as a client sending five packets of 512 bytes each. The simulation should run for 10 seconds."
+    },
+    {
+      "case_id": "268",
+      "difficulty": "introductory",
+      "topic": "lan",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/268.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/268.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/lan/268.txt",
+      "ns3_prompt": "Generate an NS-3 C++ simulation script for a four-node wired LAN network using the CSMA protocol. The nodes should be connected via a CSMA switch with a data rate of 100 Mbps and a propagation delay of 6.56 microseconds. Each node should have a unique IPv4 address in the 192.168.1.0/24 subnet. The last node should run a UDP echo server on port 9, while the first node should act as a client sending ten packets of 512 bytes each. The simulation should run for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script for a four-node wired LAN network using a CSMA-style shared network. The nodes should be connected through a shared LAN medium with a data rate of 100 Mbps and a propagation delay of 6.56 microseconds. Each node should have a unique IPv4 address in the 192.168.1.0/24 subnet. The last node should run a UDP echo server on port 9, while the first node should act as a client sending ten packets of 512 bytes each. The simulation should run for 10 seconds."
+    },
+    {
+      "case_id": "271",
+      "difficulty": "introductory",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/271.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/271.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/p2p/271.txt",
+      "ns3_prompt": "Generate an NS-3 C++ simulation script for a simple point-to-point network with two nodes connected via a wired link. The link should have a bandwidth of 10 Mbps and a delay of 2 milliseconds. The first node should act as a TCP BulkSend application transmitting unlimited data to the second node, which runs a TCP PacketSink application on port 9. The simulation should run for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script for a simple point-to-point network with two nodes connected via a wired link. The link should have a bandwidth of 10 Mbps and a delay of 2 milliseconds. The first node should act as a TCP source continuously sending data to the second node, which runs a TCP receiving endpoint on port 9. The simulation should run for 10 seconds."
+    },
+    {
+      "case_id": "293",
+      "difficulty": "introductory",
+      "topic": "tcp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/293.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/293.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/tcp/293.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script to simulate a TCP connection between two nodes over a point-to-point link. The first node should act as the TCP client, and the second node should act as the TCP server. The client should send UDP packets to the server with a packet size of 1024 bytes, a maximum of 100 packets, and an interval of 100ms. The link should have a data rate of 5 Mbps and a delay of 2ms. The simulation should run for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script to simulate a TCP connection between two nodes over a point-to-point link. The first node should act as the TCP client, and the second node should act as the TCP server. The client should send UDP packets to the server with a packet size of 1024 bytes, a maximum of 100 packets, and an interval of 100ms. The link should have a data rate of 5 Mbps and a delay of 2ms. The simulation should run for 10 seconds."
+    },
+    {
+      "case_id": "312",
+      "difficulty": "introductory",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/312.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/312.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/p2p/312.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script that sets up a wired network with two hosts connected via Point-to-Point links. The link should have a data rate of 5 Mbps and a delay of 2 ms. The first host (Node 0) should act as a TCP server on port 8080, while the second host (Node 1) should act as a TCP client, sending 1,000,000 bytes of data. The simulation should start at 1 second for the server and 2 seconds for the client, running for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script that sets up a wired network with two hosts connected via Point-to-Point links. The link should have a data rate of 5 Mbps and a delay of 2 ms. The first host (Node 0) should act as a TCP server on port 8080, while the second host (Node 1) should act as a TCP client, sending 1,000,000 bytes of data. The simulation should start at 1 second for the server and 2 seconds for the client, running for 10 seconds."
+    },
+    {
+      "case_id": "325",
+      "difficulty": "introductory",
+      "topic": "tcp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/325.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/325.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/tcp/325.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script that simulates a TCP connection between two nodes using a point-to-point link. The client sends data to the server, and the Round-Trip Time (RTT) is measured and logged during the communication. The point-to-point link has a data rate of 5 Mbps and a delay of 10 ms. The server starts at 1 second, and the client starts at 2 seconds. The simulation runs for 10 seconds, and the RTT value should be printed during the simulation.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script that simulates a TCP connection between two nodes using a point-to-point link. The client sends data to the server, and the Round-Trip Time (RTT) is measured and logged during the communication. The point-to-point link has a data rate of 5 Mbps and a delay of 10 ms. The server starts at 1 second, and the client starts at 2 seconds. The simulation runs for 10 seconds, and the RTT value should be printed during the simulation."
+    },
+    {
+      "case_id": "329",
+      "difficulty": "introductory",
+      "topic": "tcp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/329.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/329.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/tcp/329.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script that sets up a simple TCP connection between three nodes. Two of the nodes (Node 0 and Node 1) act as clients, and one node (Node 2) is the TCP server. Use PointToPoint links to connect the nodes with a 1Mbps data rate and 2ms delay. The server (Node 2) listens on port 9, while the clients send TCP traffic starting at 2 seconds (Node 0) and 3 seconds (Node 1). The simulation should last for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script that sets up a simple TCP connection between three nodes. Two of the nodes (Node 0 and Node 1) act as clients, and one node (Node 2) is the TCP server. Use point-to-point links to connect the nodes with a 1Mbps data rate and 2ms delay. The server (Node 2) listens on port 9, while the clients send TCP traffic starting at 2 seconds (Node 0) and 3 seconds (Node 1). The simulation should last for 10 seconds."
+    },
+    {
+      "case_id": "363",
+      "difficulty": "introductory",
+      "topic": "nodes",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/363.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/363.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/nodes/363.txt",
+      "ns3_prompt": "Create an Ethernet network in NS-3 with two nodes. The first node (client) sends TCP packets to the second node (server). Set the link data rate to 100Mbps and delay to 5ms. Use 192.168.1.0/24 IP addresses. The client sends packets at 0.1s intervals starting at 2s, and the server runs from 1s to 10s. Run the simulation for 10s.",
+      "nspy_prompt": "Create an Ethernet network in Python ns.py with two nodes. The first node (client) sends TCP packets to the second node (server). Set the link data rate to 100Mbps and delay to 5ms. Use 192.168.1.0/24 IP addresses. The client sends packets at 0.1s intervals starting at 2s, and the server runs from 1s to 10s. Run the simulation for 10s."
+    },
+    {
+      "case_id": "397",
+      "difficulty": "introductory",
+      "topic": "ip",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/397.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/397.txt",
+      "source_ns3_classified_path": "ns3/ns3_introductory/prompts/ip/397.txt",
+      "ns3_prompt": "Simulate a Wi-Fi network with two nodes: a sender (AP) and a receiver (STA). Use UDP communication with the sender sending 1000 packets at intervals of 20ms to the receiver. Configure the nodes with static mobility and assign them IP addresses. The receiver should run a UDP server on port 9.",
+      "nspy_prompt": "Simulate a wireless network with two nodes: a sender node and a receiver node. Use UDP communication with the sender sending 1000 packets at intervals of 20ms to the receiver. Configure the nodes with static mobility and assign them IP addresses. The receiver should run a UDP server on port 9."
+    },
+    {
+      "case_id": "323",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/323.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/323.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/p2p/323.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script that simulates a Point-to-Point (P2P) network with two nodes. One node acts as a TCP server on port 8080, and the other node acts as a TCP client. The client sends 1,000 TCP packets of 1024 bytes each with an interval of 0.01 seconds. The server starts at 1 second, and the client starts at 2 seconds. The point-to-point link has a data rate of 5 Mbps and a delay of 2 ms. The simulation runs for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script that simulates a Point-to-Point (P2P) network with two nodes. One node acts as a TCP server on port 8080, and the other node acts as a TCP client. The client sends 1,000 TCP packets of 1024 bytes each with an interval of 0.01 seconds. The server starts at 1 second, and the client starts at 2 seconds. The point-to-point link has a data rate of 5 Mbps and a delay of 2 ms. The simulation runs for 10 seconds."
+    },
+    {
+      "case_id": "339",
+      "difficulty": "intermediate",
+      "topic": "tcp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/339.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/339.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/tcp/339.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script for a TCP client-server simulation over a point-to-point link. Create two nodes: one as a TCP server and the other as a TCP client. The client sends 100 TCP packets of size 512 bytes to the server every 0.1 seconds. The link between the nodes has a 5 Mbps data rate and a 2 ms delay. Use port 9 for communication, and run the simulation for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script for a TCP client-server simulation over a point-to-point link. Create two nodes: one as a TCP server and the other as a TCP client. The client sends 100 TCP packets of size 512 bytes to the server every 0.1 seconds. The link between the nodes has a 5 Mbps data rate and a 2 ms delay. Use port 9 for communication, and run the simulation for 10 seconds."
+    },
+    {
+      "case_id": "343",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/343.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/343.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/p2p/343.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script to simulate a Point-to-Point network with two nodes communicating using UDP. The link between the nodes should have a bandwidth of 5Mbps and a delay of 2ms. The client node (node 0) sends 10 UDP packets of 1024 bytes every 1 second to the server node (node 1) on port 9. The server (node 1) should be running an UDP echo server on port 9. The simulation should run for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script to simulate a Point-to-Point network with two nodes communicating using UDP. The link between the nodes should have a bandwidth of 5Mbps and a delay of 2ms. The client node (node 0) sends 10 UDP packets of 1024 bytes every 1 second to the server node (node 1) on port 9. The server (node 1) should be running an UDP echo server on port 9. The simulation should run for 10 seconds."
+    },
+    {
+      "case_id": "345",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/345.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/345.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/p2p/345.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script to simulate a simple wired network using a point-to-point link with two nodes. The nodes should be connected with a 5 Mbps data rate and a 2 ms delay. Node 1 should act as a TCP server listening on port 9. Node 0 should act as a TCP client, sending 10 packets of 512 bytes to the server at intervals of 0.1 seconds. The simulation should run for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script to simulate a simple wired network using a point-to-point link with two nodes. The nodes should be connected with a 5 Mbps data rate and a 2 ms delay. Node 1 should act as a TCP server listening on port 9. Node 0 should act as a TCP client, sending 10 packets of 512 bytes to the server at intervals of 0.1 seconds. The simulation should run for 10 seconds."
+    },
+    {
+      "case_id": "350",
+      "difficulty": "intermediate",
+      "topic": "tcp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/350.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/350.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/tcp/350.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script to simulate TCP communication between two nodes in a point-to-point network. One node should act as a TCP server and the other as a TCP client. The client should send 10 packets of size 1024 bytes at a 1-second interval. The server should be installed on Node 0, and the client on Node 1. The nodes should be connected via a point-to-point link with a 5 Mbps data rate and 2 ms delay. The simulation should run for 10 seconds, with the server starting at 1 second and the client starting at 2 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script to simulate TCP communication between two nodes in a point-to-point network. One node should act as a TCP server and the other as a TCP client. The client should send 10 packets of size 1024 bytes at a 1-second interval. The server should be installed on Node 0, and the client on Node 1. The nodes should be connected via a point-to-point link with a 5 Mbps data rate and 2 ms delay. The simulation should run for 10 seconds, with the server starting at 1 second and the client starting at 2 seconds."
+    },
+    {
+      "case_id": "352",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/352.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/352.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/p2p/352.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script that simulates a Point-to-Point (P2P) wired network with two nodes connected via a 10 Mbps link with 2 ms delay. The first node should run a TCP client using the OnOff application, sending 1024-byte packets at a 5 Mbps data rate to the second node, which runs a TCP server. The simulation should assign IP addresses in the 192.168.1.0/24 subnet, with the server on 192.168.1.2. The server starts at 1 second, and the client starts at 2 seconds. The simulation should run for 10 seconds.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script that simulates a Point-to-Point (P2P) wired network with two nodes connected via a 10 Mbps link with 2 ms delay. The first node should run a TCP client using periodic traffic generation, sending 1024-byte packets at a 5 Mbps data rate to the second node, which runs a TCP server. The simulation should assign IP addresses in the 192.168.1.0/24 subnet, with the server on 192.168.1.2. The server starts at 1 second, and the client starts at 2 seconds. The simulation should run for 10 seconds."
+    },
+    {
+      "case_id": "356",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/356.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/356.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/p2p/356.txt",
+      "ns3_prompt": "Generate an NS-3 C++ script that simulates a Point-to-Point (P2P) wired network between two nodes. The link should have a data rate of 5 Mbps and a propagation delay of 2 ms. Node 0 should send TCP traffic using a BulkSend application, transmitting unlimited data to Node 1, which runs a PacketSink application to receive the packets. The simulation should run from 1 second to 10 seconds, using the 10.1.1.0/24 subnet.",
+      "nspy_prompt": "Generate a Python ns.py network simulation script that simulates a Point-to-Point (P2P) wired network between two nodes. The link should have a data rate of 5 Mbps and a propagation delay of 2 ms. Node 0 should send TCP traffic using a continuous TCP data sender, transmitting unlimited data to Node 1, which runs a receiving endpoint to receive the packets. The simulation should run from 1 second to 10 seconds, using the 10.1.1.0/24 subnet."
+    },
+    {
+      "case_id": "361",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/361.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/361.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/p2p/361.txt",
+      "ns3_prompt": "Create an NS-3 C++ point-to-point network with two nodes. The first node (client) sends TCP packets to the second node (server). Use a 5Mbps data rate and a 2ms delay. The client sends packets at 0.1s intervals, and the server runs from 1s to 10s. Assign IPs in the 10.1.1.0/24 range. Run the simulation for 10s.",
+      "nspy_prompt": "Create a Python ns.py point-to-point network with two nodes. The first node (client) sends TCP packets to the second node (server). Use a 5Mbps data rate and a 2ms delay. The client sends packets at 0.1s intervals, and the server runs from 1s to 10s. Assign IPs in the 10.1.1.0/24 range. Run the simulation for 10s."
+    },
+    {
+      "case_id": "379",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/379.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/379.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/p2p/379.txt",
+      "ns3_prompt": "Set up a point-to-point network in NS-3 with two nodes. Configure a point-to-point link with a data rate of 5Mbps and a delay of 2ms. Node 1 sends UDP packets to Node 2, with a server running on Node 2. The simulation should run for 10 seconds, starting the server at 1s and the client at 2s.",
+      "nspy_prompt": "Set up a point-to-point network in Python ns.py with two nodes. Configure a point-to-point link with a data rate of 5Mbps and a delay of 2ms. Node 1 sends UDP packets to Node 2, with a server running on Node 2. The simulation should run for 10 seconds, starting the server at 1s and the client at 2s."
+    },
+    {
+      "case_id": "394",
+      "difficulty": "intermediate",
+      "topic": "tcp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/394.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/394.txt",
+      "source_ns3_classified_path": "ns3/ns3_intermediate/prompts/tcp/394.txt",
+      "ns3_prompt": "Create a simple TCP connection simulation between two nodes over a point-to-point link in NS-3. Set the data rate to 5Mbps, the delay to 10ms, and introduce a 0.1 packet loss. One node should act as a TCP server, and the other as a TCP client, sending packets for 10 seconds.",
+      "nspy_prompt": "Create a simple TCP connection simulation between two nodes over a point-to-point link in Python ns.py. Set the data rate to 5Mbps, the delay to 10ms, and introduce a 0.1 packet loss. One node should act as a TCP server, and the other as a TCP client, sending packets for 10 seconds."
+    },
+    {
+      "case_id": "7",
+      "difficulty": "advanced",
+      "topic": "topology",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/7.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/7.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/topology/7.txt",
+      "ns3_prompt": "Create a ring topology network using ns3 where four nodes are connected in a circular manner with point-to-point links between adjacent nodes. Assign IP addresses within the 192.9.39.0/24 network, and use the UDP Echo Client-Server application for communication. Each node should act as both a client and a server at least once, but only one pair of client-server applications should run at any given time. Ensure that each client sends exactly 4 packets, with a transmission interval of 1 second, and configure the server to respond to the client's requests. Additionally, configure the link data rate to 5Mbps and a delay of 2ms.",
+      "nspy_prompt": "Create a ring topology network using Python ns.py where four nodes are connected in a circular manner with point-to-point links between adjacent nodes. Assign IP addresses within the 192.9.39.0/24 network, and use the UDP echo-style client-server communication for communication. Each node should act as both a client and a server at least once, but only one pair of client-server applications should run at any given time. Ensure that each client sends exactly 4 packets, with a transmission interval of 1 second, and configure the server to respond to the client's requests. Additionally, configure the link data rate to 5Mbps and a delay of 2ms."
+    },
+    {
+      "case_id": "11",
+      "difficulty": "advanced",
+      "topic": "csma",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/11.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/11.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/csma/11.txt",
+      "ns3_prompt": "Generate a C++ program using the NS-3 simulation framework to simulate a network topology with two nodes (n0, n1) connected via a CSMA LAN. The program should simulate a UDP flow from node n0 to node n1, where the client on n0 sends 1024-byte packets at 50 ms intervals, for a maximum of 320 packets or until the simulation ends. The user should be able to select either IPv4 or IPv6 addressing via command-line arguments, and there should be an option to enable or disable logging statements. If logging is enabled, log detailed information for the UDP client and server. The CSMA channel should be configured with a data rate of 5 Mbps, a delay of 2 ms, and an MTU of 1400 bytes. The server should run on port 4000, and the client should start sending packets at 2 seconds, with the simulation running for a total of 10 seconds. Ensure the program uses the necessary NS-3 modules (applications, core, csma, and internet) and outputs appropriate log messages during the simulation.",
+      "nspy_prompt": "Generate a Python ns.py program to simulate a network topology with two nodes (n0, n1) connected via a CSMA-style LAN. The program should simulate a UDP flow from node n0 to node n1, where the client on n0 sends 1024-byte packets at 50 ms intervals, for a maximum of 320 packets or until the simulation ends. The user should be able to configure IPv4-style addressing through script parameters, and there should be an option to enable or disable logging statements. If logging is enabled, log detailed information for the UDP client and server. The CSMA channel should be configured with a data rate of 5 Mbps, a delay of 2 ms, and an MTU of 1400 bytes. The server should run on port 4000, and the client should start sending packets at 2 seconds, with the simulation running for a total of 10 seconds. Ensure the program uses the appropriate ns.py components for applications, event scheduling, CSMA-style links, and IP addressing and outputs appropriate log messages during the simulation."
+    },
+    {
+      "case_id": "131",
+      "difficulty": "advanced",
+      "topic": "protocols",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/131.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/131.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/protocols/131.txt",
+      "ns3_prompt": "Simulate the \"count to infinity\" problem in a small network using Distance Vector (DV) routing in NS-3. The network consists of three routers (A, B, and C) connected in a triangle. Router A connects to router B, and router B connects to router C. Initially, all routers exchange routing information and establish routes. After a few seconds, the link between router B and router C is intentionally broken. Observe how routers A and C incorrectly continue to believe they can reach each other through the failed link and increment their hop counts until they reach the maximum hop count, simulating the \"count to infinity\" problem.",
+      "nspy_prompt": "Simulate the \"count to infinity\" problem in a small network using a custom logical Distance Vector (DV) routing model in ns.py. The network consists of three routers (A, B, and C) connected in a triangle. Router A connects to router B, and router B connects to router C. Initially, all routers exchange routing information and establish routes. After a few seconds, the link between router B and router C is intentionally broken. Observe how routers A and C incorrectly continue to believe they can reach each other through the failed link and increment their hop counts until they reach the maximum hop count, simulating the \"count to infinity\" problem."
+    },
+    {
+      "case_id": "136",
+      "difficulty": "advanced",
+      "topic": "udp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/136.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/136.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/udp/136.txt",
+      "ns3_prompt": "Generate a C++ program using ns-3 to simulate a UDP Echo Client and Server between two nodes. Set up a point-to-point connection between the nodes with a link of 5Mbps data rate and 2ms delay. The client on one node should send UDP packets to the server on the other node, and the simulation should log packet transmission and reception. Include packet size, interval, and the number of packets to be transmitted in the configuration.",
+      "nspy_prompt": "Generate a Python ns.py program to simulate a UDP echo-style client and server between two nodes. Set up a point-to-point connection between the nodes with a link of 5Mbps data rate and 2ms delay. The client on one node should send UDP packets to the server on the other node, and the simulation should log packet transmission and reception. Include packet size, interval, and the number of packets to be transmitted in the configuration."
+    },
+    {
+      "case_id": "137",
+      "difficulty": "advanced",
+      "topic": "udp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/137.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/137.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/udp/137.txt",
+      "ns3_prompt": "Generate a C++ program using ns-3 to simulate a UDP Echo Client and Server between three nodes. Set up two point-to-point connections: one between the first and second nodes, and another between the second and third nodes. Both links should have a data rate of 5Mbps and a delay of 2ms. The client on the first node should send UDP packets to the server on the third node, with the second node acting as a router. The simulation should log packet transmission and reception, and the IP address configuration should reflect proper routing between the nodes.",
+      "nspy_prompt": "Generate a Python ns.py program to simulate a UDP echo-style client and server between three nodes. Set up two point-to-point connections: one between the first and second nodes, and another between the second and third nodes. Both links should have a data rate of 5Mbps and a delay of 2ms. The client on the first node should send UDP packets to the server on the third node, with the second node forwarding packets between links. The simulation should log packet transmission and reception, and the IP address configuration should be consistent across the connected links."
+    },
+    {
+      "case_id": "138",
+      "difficulty": "advanced",
+      "topic": "udp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/138.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/138.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/udp/138.txt",
+      "ns3_prompt": "Generate a C++ program using ns-3 to simulate a UDP Echo Client and Server for four nodes. Set up three point-to-point links: one between node 0 and node 1, another between node 1 and node 2, and a third between node 2 and node 3. All links should have a data rate of 5Mbps and a delay of 2ms. The client on node 0 should send UDP packets to the server on node 3, with nodes 1 and 2 acting as routers. Ensure proper routing and log packet transmission and reception during the simulation.",
+      "nspy_prompt": "Generate a Python ns.py program to simulate a UDP echo-style client and server for four nodes. Set up three point-to-point links: one between node 0 and node 1, another between node 1 and node 2, and a third between node 2 and node 3. All links should have a data rate of 5Mbps and a delay of 2ms. The client on node 0 should send UDP packets to the server on node 3, with nodes 1 and 2 forwarding packets between links. Ensure proper packet forwarding and log packet transmission and reception during the simulation."
+    },
+    {
+      "case_id": "139",
+      "difficulty": "advanced",
+      "topic": "udp",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/139.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/139.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/udp/139.txt",
+      "ns3_prompt": "Create a C++ program using ns-3 to simulate a UDP Echo Client and Server for six nodes. Set up five point-to-point links: one between node 0 and node 1, another between node 1 and node 2, one between node 2 and node 3, one between node 3 and node 4, and the last one between node 4 and node 5. All links should have a data rate of 5Mbps and a delay of 2ms. The client on node 0 should send UDP packets to the server on node 5, with nodes 1, 2, 3, and 4 acting as routers. Ensure proper routing and log packet transmission and reception during the simulation.",
+      "nspy_prompt": "Create a Python ns.py program to simulate a UDP echo-style client and server for six nodes. Set up five point-to-point links: one between node 0 and node 1, another between node 1 and node 2, one between node 2 and node 3, one between node 3 and node 4, and the last one between node 4 and node 5. All links should have a data rate of 5Mbps and a delay of 2ms. The client on node 0 should send UDP packets to the server on node 5, with nodes 1, 2, 3, and 4 forwarding packets between links. Ensure proper packet forwarding and log packet transmission and reception during the simulation."
+    },
+    {
+      "case_id": "141",
+      "difficulty": "advanced",
+      "topic": "topology",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/141.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/141.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/topology/141.txt",
+      "ns3_prompt": "Create a C++ simulation using ns-3 to simulate a ring topology with 3 nodes. The nodes are interconnected in a ring, and point-to-point links are used between adjacent nodes. Set the link data rate to 10Mbps and delay to 2ms. Install basic Internet stack, assign IP addresses, and simulate packet transmission between the nodes in the ring. Use logging to track packet transmissions.",
+      "nspy_prompt": "Create a Python ns.py simulation to simulate a ring topology with 3 nodes. The nodes are interconnected in a ring, and point-to-point links are used between adjacent nodes. Set the link data rate to 10Mbps and delay to 2ms. Model packet forwarding behavior, assign IP addresses, and simulate packet transmission between the nodes in the ring. Use logging to track packet transmissions."
+    },
+    {
+      "case_id": "142",
+      "difficulty": "advanced",
+      "topic": "topology",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/142.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/142.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/topology/142.txt",
+      "ns3_prompt": "Create a C++ simulation using ns-3 to simulate a star topology with 3 nodes. There should be a central node connected to 2 other nodes with point-to-point links. Set the link data rate to 5Mbps and delay to 1ms. Install the Internet stack, assign IP addresses, and simulate packet transmission between the peripheral nodes via the central node. Use logging to track packet transmissions.",
+      "nspy_prompt": "Create a Python ns.py simulation to simulate a star topology with 3 nodes. There should be a central node connected to 2 other nodes with point-to-point links. Set the link data rate to 5Mbps and delay to 1ms. Model packet forwarding behavior, assign IP addresses, and simulate packet transmission between the peripheral nodes via the central node. Use logging to track packet transmissions."
+    },
+    {
+      "case_id": "143",
+      "difficulty": "advanced",
+      "topic": "topology",
+      "ns3_prompt_file": "framework_datasets/ns3/cross_framework_30/prompts/143.txt",
+      "nspy_prompt_file": "framework_datasets/nspy/cross_framework_30/prompts/143.txt",
+      "source_ns3_classified_path": "ns3/ns3_advanced/prompts/topology/143.txt",
+      "ns3_prompt": "Create a C++ simulation using ns-3 to simulate a tree topology with 4 nodes. In this configuration, one root node connects to two child nodes, and one of the child nodes connects to a leaf node. Use point-to-point links with a data rate of 5Mbps and a delay of 2ms. Install the Internet stack, assign IP addresses, and simulate packet transmission from the leaf node to the root node. Use logging to track packet transmissions.",
+      "nspy_prompt": "Create a Python ns.py simulation to simulate a tree topology with 4 nodes. In this configuration, one root node connects to two child nodes, and one of the child nodes connects to a leaf node. Use point-to-point links with a data rate of 5Mbps and a delay of 2ms. Model packet forwarding behavior, assign IP addresses, and simulate packet transmission from the leaf node to the root node. Use logging to track packet transmissions."
+    }
+  ]
+}

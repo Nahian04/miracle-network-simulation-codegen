@@ -1,0 +1,1 @@
+Generate a Python ns.py network simulation script for a simple point-to-point network with two nodes connected via a wired link. The link should have a bandwidth of 10 Mbps and a delay of 2 milliseconds. The first node should act as a TCP source continuously sending data to the second node, which runs a TCP receiving endpoint on port 9. The simulation should run for 10 seconds.

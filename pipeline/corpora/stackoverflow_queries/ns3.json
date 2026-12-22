@@ -1,0 +1,20 @@
+{
+  "framework": "ns3",
+  "tagged": "ns-3",
+  "pagesize": 12,
+  "max_chunks": 50,
+  "queries": [
+    "ns-3 wifi helper",
+    "ns-3 lte epc",
+    "ns-3 udp echo",
+    "ns-3 tcp packetsink bulksend",
+    "ns-3 point to point helper",
+    "ns-3 csma helper",
+    "ns-3 aodv routing",
+    "ns-3 mobility model",
+    "ns-3 netanim",
+    "ns-3 internetstackhelper ipv4addresshelper",
+    "ns-3 wifimachelper adhoc",
+    "ns-3 compile error header"
+  ]
+}

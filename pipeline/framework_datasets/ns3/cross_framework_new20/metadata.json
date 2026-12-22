@@ -1,0 +1,282 @@
+{
+ "dataset_name": "cross_framework_new20",
+ "source_framework": "ns3",
+ "target_framework": "ns3",
+ "description": "20 additional Cross cases (Cross-50 = Cross30 + these 20), randomly selected from a pool of 46 simple wired ns-3 scenarios; mapping adaptations recorded per case.",
+ "cases": [
+  {
+   "case_id": "231",
+   "difficulty": "introductory",
+   "topic": "tcp",
+   "prompt_file": "prompts/231.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_introductory/prompts/tcp/231.txt",
+   "ns3_prompt": "Write an NS-3 simulation in C++ where two nodes communicate using TCP over a point-to-point link. The client should send a small amount of data to the server using a TCP socket. The server should log the reception. Keep the setup minimal and the simulation short.",
+   "target_prompt": "Write an NS-3 simulation in C++ where two nodes communicate using TCP over a point-to-point link. The client should send a small amount of data to the server using a TCP socket. The server should log the reception. Keep the setup minimal and the simulation short.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "264",
+   "difficulty": "introductory",
+   "topic": "csma",
+   "prompt_file": "prompts/264.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_introductory/prompts/csma/264.txt",
+   "ns3_prompt": "Generate an NS-3 C++ simulation script for a CSMA (Ethernet) wired network with four nodes. The nodes should be connected using a CSMA channel with a data rate of 100 Mbps and a propagation delay of 6560 nanoseconds. Each node should have a unique IPv4 address in the 192.168.1.0/24 subnet. The last node should run a UDP echo server on port 9, while the first node acts as a client sending five packets of 512 bytes each. The simulation should run for 10 seconds.",
+   "target_prompt": "Generate an NS-3 C++ simulation script for a CSMA (Ethernet) wired network with four nodes. The nodes should be connected using a CSMA channel with a data rate of 100 Mbps and a propagation delay of 6560 nanoseconds. Each node should have a unique IPv4 address in the 192.168.1.0/24 subnet. The last node should run a UDP echo server on port 9, while the first node acts as a client sending five packets of 512 bytes each. The simulation should run for 10 seconds.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "221",
+   "difficulty": "introductory",
+   "topic": "udp",
+   "prompt_file": "prompts/221.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_introductory/prompts/udp/221.txt",
+   "ns3_prompt": "Write an NS-3 simulation in C++ where a client communicates with multiple servers using UDP. The client should send packets to two different servers at regular intervals. Each server should listen on a different port and log the received packets. Set up a simple point-to-point network where the client is connected to both servers via a switch (CSMA network). Implement custom UDP socket applications instead of using NS-3\u2019s built-in UdpEchoClient and UdpEchoServer. The simulation should run for 10 seconds.",
+   "target_prompt": "Write an NS-3 simulation in C++ where a client communicates with multiple servers using UDP. The client should send packets to two different servers at regular intervals. Each server should listen on a different port and log the received packets. Set up a simple point-to-point network where the client is connected to both servers via a switch (CSMA network). Implement custom UDP socket applications instead of using NS-3\u2019s built-in UdpEchoClient and UdpEchoServer. The simulation should run for 10 seconds.",
+   "mapping_notes": [
+    {
+     "category": "terminology adapted",
+     "note": "\"(CSMA network)\" parenthetical removed and the ns-3 built-in UdpEchoClient/UdpEchoServer clause removed (ns-3-specific); \"via a switch\" and \"custom UDP socket applications\" kept",
+     "assessment_rule": "one explicit switch node connects the client to both servers (no switch = fail); custom UDP client/server applications, not built-in echo apps"
+    }
+   ],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "239",
+   "difficulty": "introductory",
+   "topic": "tcp",
+   "prompt_file": "prompts/239.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_introductory/prompts/tcp/239.txt",
+   "ns3_prompt": "Write an NS-3 simulation in C++ where a TCP client and TCP server communicate over a Point-to-Point (P2P) network with an intermediate router node. The client sends TCP packets to the server, and the server acknowledges the packets.",
+   "target_prompt": "Write an NS-3 simulation in C++ where a TCP client and TCP server communicate over a Point-to-Point (P2P) network with an intermediate router node. The client sends TCP packets to the server, and the server acknowledges the packets.",
+   "mapping_notes": [
+    {
+     "category": "ambiguity resolved",
+     "note": "\"server acknowledges\" is interpreted as TCP-level acknowledgements in all four frameworks (an additional application reply is allowed but not required)",
+     "assessment_rule": "TCP-level ACKs"
+    }
+   ],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "310",
+   "difficulty": "introductory",
+   "topic": "p2p",
+   "prompt_file": "prompts/310.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_introductory/prompts/p2p/310.txt",
+   "ns3_prompt": "Generate an NS-3 C++ script simulating a point-to-point network between two nodes with a TCP bulk sender on Node 0 and a TCP sink on Node 1. The link should have a 5 Mbps data rate and a 2 ms delay. The IP range should be 10.1.1.0/24. The TCP sink should start at 1 second and run until 10 seconds, while the TCP sender starts at 2 seconds. The sender should transfer unlimited data (MaxBytes = 0).",
+   "target_prompt": "Generate an NS-3 C++ script simulating a point-to-point network between two nodes with a TCP bulk sender on Node 0 and a TCP sink on Node 1. The link should have a 5 Mbps data rate and a 2 ms delay. The IP range should be 10.1.1.0/24. The TCP sink should start at 1 second and run until 10 seconds, while the TCP sender starts at 2 seconds. The sender should transfer unlimited data (MaxBytes = 0).",
+   "mapping_notes": [
+    {
+     "category": "terminology adapted",
+     "note": "\"(MaxBytes = 0)\" removed (ns-3 API detail); \"unlimited data\" kept",
+     "assessment_rule": "sender starts at 2 s and sends unlimited data (no byte cap); sink runs 1 s to 10 s; no sender stop time is imposed"
+    }
+   ],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "282",
+   "difficulty": "introductory",
+   "topic": "csma",
+   "prompt_file": "prompts/282.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_introductory/prompts/csma/282.txt",
+   "ns3_prompt": "Generate an NS-3 C++ simulation script for a CSMA (Ethernet-based) network with four nodes. The first node should act as a TCP server on port 8080, while the other three nodes should be TCP clients sending data to the server at 5 Mbps. The CSMA network should have a 100 Mbps data rate with a propagation delay of 6560 ns. The simulation should run for 10 seconds, and packet capture (PCAP) should be enabled for analysis.",
+   "target_prompt": "Generate an NS-3 C++ simulation script for a CSMA (Ethernet-based) network with four nodes. The first node should act as a TCP server on port 8080, while the other three nodes should be TCP clients sending data to the server at 5 Mbps. The CSMA network should have a 100 Mbps data rate with a propagation delay of 6560 ns. The simulation should run for 10 seconds, and packet capture (PCAP) should be enabled for analysis.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "366",
+   "difficulty": "introductory",
+   "topic": "nodes",
+   "prompt_file": "prompts/366.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_introductory/prompts/nodes/366.txt",
+   "ns3_prompt": "Set up a simple TCP connection in NS-3 with two nodes using the TCP NewReno protocol. One node (server) listens on port 9, and the other node (client) sends TCP packets to the server. Set the link data rate to 5Mbps, and run the simulation for 10s.",
+   "target_prompt": "Set up a simple TCP connection in NS-3 with two nodes using the TCP NewReno protocol. One node (server) listens on port 9, and the other node (client) sends TCP packets to the server. Set the link data rate to 5Mbps, and run the simulation for 10s.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "385",
+   "difficulty": "intermediate",
+   "topic": "p2p",
+   "prompt_file": "prompts/385.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_intermediate/prompts/p2p/385.txt",
+   "ns3_prompt": "Create a point-to-point network with two nodes in NS-3. Node 0 sends UDP packets to Node 1 starting at 2s and stopping at 10s. Use a data rate of 10Mbps, a delay of 5ms, and assign IP addresses starting with 192.168.1.0/24. The server on Node 1 starts at 1s and the simulation runs for 10 seconds.",
+   "target_prompt": "Create a point-to-point network with two nodes in NS-3. Node 0 sends UDP packets to Node 1 starting at 2s and stopping at 10s. Use a data rate of 10Mbps, a delay of 5ms, and assign IP addresses starting with 192.168.1.0/24. The server on Node 1 starts at 1s and the simulation runs for 10 seconds.",
+   "mapping_notes": [
+    {
+     "category": "ambiguity inherited",
+     "note": "client stop time equals simulation stop time; a boundary packet may not be delivered",
+     "assessment_rule": "a packet at exactly the stop time is not required"
+    }
+   ],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "234",
+   "difficulty": "intermediate",
+   "topic": "udp",
+   "prompt_file": "prompts/234.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_intermediate/prompts/udp/234.txt",
+   "ns3_prompt": "Write an NS-3 simulation in C++ where a node acts as a relay between a client and a server using a simple UDP forwarding mechanism. The client sends a UDP message to the relay, and the relay forwards it to the server. The server logs received messages. Keep the setup minimal with point-to-point links.",
+   "target_prompt": "Write an NS-3 simulation in C++ where a node acts as a relay between a client and a server using a simple UDP forwarding mechanism. The client sends a UDP message to the relay, and the relay forwards it to the server. The server logs received messages. Keep the setup minimal with point-to-point links.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "369",
+   "difficulty": "intermediate",
+   "topic": "p2p",
+   "prompt_file": "prompts/369.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_intermediate/prompts/p2p/369.txt",
+   "ns3_prompt": "Create a simple point-to-point network in NS-3 with two nodes. The first node sends UDP packets to the second node. Use a link speed of 5Mbps and a delay of 2ms. Run the simulation for 10s.",
+   "target_prompt": "Create a simple point-to-point network in NS-3 with two nodes. The first node sends UDP packets to the second node. Use a link speed of 5Mbps and a delay of 2ms. Run the simulation for 10s.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "336",
+   "difficulty": "intermediate",
+   "topic": "tcp",
+   "prompt_file": "prompts/336.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_intermediate/prompts/tcp/336.txt",
+   "ns3_prompt": "Generate an NS-3 C++ script to simulate a wired network with TCP communication between two computers. The first computer (Computer 1) sends 10 TCP packets (each 1024 bytes) to the second computer (Computer 2) over a Point-to-Point connection with a data rate of 5 Mbps and a 10 ms delay. The communication takes place on port 9, and the client sends packets at a 1-second interval. Use the IP address range 192.168.1.0/24.",
+   "target_prompt": "Generate an NS-3 C++ script to simulate a wired network with TCP communication between two computers. The first computer (Computer 1) sends 10 TCP packets (each 1024 bytes) to the second computer (Computer 2) over a Point-to-Point connection with a data rate of 5 Mbps and a 10 ms delay. The communication takes place on port 9, and the client sends packets at a 1-second interval. Use the IP address range 192.168.1.0/24.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "372",
+   "difficulty": "intermediate",
+   "topic": "tcp",
+   "prompt_file": "prompts/372.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_intermediate/prompts/tcp/372.txt",
+   "ns3_prompt": "Create an Ethernet-based TCP communication network in NS-3 with two nodes. One node sends TCP packets to the other using a point-to-point link with 100Mbps and 2ms delay. Run the simulation for 10s.",
+   "target_prompt": "Create an Ethernet-based TCP communication network in NS-3 with two nodes. One node sends TCP packets to the other using a point-to-point link with 100Mbps and 2ms delay. Run the simulation for 10s.",
+   "mapping_notes": [
+    {
+     "category": "ambiguity inherited",
+     "note": "original mixes Ethernet-based wording with a point-to-point link; wording kept",
+     "assessment_rule": "a wired point-to-point link at 100 Mbps / 2 ms is accepted"
+    }
+   ],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "381",
+   "difficulty": "intermediate",
+   "topic": "tcp",
+   "prompt_file": "prompts/381.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_intermediate/prompts/tcp/381.txt",
+   "ns3_prompt": "Create a simple TCP connection in NS-3 between two nodes using a point-to-point link with a data rate of 10Mbps and a delay of 5ms. Set up a TCP server on Node 2 and a TCP client on Node 1. The client should start sending data at 1s and stop at 10s. The simulation should run for 10 seconds.",
+   "target_prompt": "Create a simple TCP connection in NS-3 between two nodes using a point-to-point link with a data rate of 10Mbps and a delay of 5ms. Set up a TCP server on Node 2 and a TCP client on Node 1. The client should start sending data at 1s and stop at 10s. The simulation should run for 10 seconds.",
+   "mapping_notes": [
+    {
+     "category": "ambiguity inherited",
+     "note": "Node 1/Node 2 naming kept from the original",
+     "assessment_rule": "Node 1 = client, Node 2 = server; labels, not zero-based indices"
+    }
+   ],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "384",
+   "difficulty": "intermediate",
+   "topic": "p2p",
+   "prompt_file": "prompts/384.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_intermediate/prompts/p2p/384.txt",
+   "ns3_prompt": "Create a point-to-point network in NS-3 with two nodes. Node 0 sends TCP packets to Node 1 starting at 2s and stopping at 5s. Use a data rate of 5Mbps, a delay of 2ms, and assign IP addresses starting with 10.1.1.0/24. The server should start at 1s, and the simulation should run for 5 seconds.",
+   "target_prompt": "Create a point-to-point network in NS-3 with two nodes. Node 0 sends TCP packets to Node 1 starting at 2s and stopping at 5s. Use a data rate of 5Mbps, a delay of 2ms, and assign IP addresses starting with 10.1.1.0/24. The server should start at 1s, and the simulation should run for 5 seconds.",
+   "mapping_notes": [
+    {
+     "category": "ambiguity inherited",
+     "note": "client stop time equals simulation stop time; a boundary packet may not be delivered",
+     "assessment_rule": "a packet at exactly the stop time is not required"
+    }
+   ],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "197",
+   "difficulty": "advanced",
+   "topic": "p2p",
+   "prompt_file": "prompts/197.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_advanced/prompts/p2p/197.txt",
+   "ns3_prompt": "Simulate a basic wired network using ns-3, where three nodes are connected in a simple point-to-point (P2P) topology. The first node sends TCP traffic to the third node, while the second node acts as a router forwarding packets between them. Implement packet tracing to log the number of transmitted and received packets on each node. Capture and analyze the packets in a pcap file for deeper analysis.",
+   "target_prompt": "Simulate a basic wired network using ns-3, where three nodes are connected in a simple point-to-point (P2P) topology. The first node sends TCP traffic to the third node, while the second node acts as a router forwarding packets between them. Implement packet tracing to log the number of transmitted and received packets on each node. Capture and analyze the packets in a pcap file for deeper analysis.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "140",
+   "difficulty": "advanced",
+   "topic": "socket",
+   "prompt_file": "prompts/140.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_advanced/prompts/socket/140.txt",
+   "ns3_prompt": "Create a C++ program using ns-3 to simulate a basic TCP Socket communication between two nodes. Set up a point-to-point link between the nodes with a data rate of 5Mbps and a delay of 2ms. Use a custom TCP socket on one node to send data to another node, acting as a server, using the socket API. Log the data transmission and reception events during the simulation",
+   "target_prompt": "Create a C++ program using ns-3 to simulate a basic TCP Socket communication between two nodes. Set up a point-to-point link between the nodes with a data rate of 5Mbps and a delay of 2ms. Use a custom TCP socket on one node to send data to another node, acting as a server, using the socket API. Log the data transmission and reception events during the simulation",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "151",
+   "difficulty": "advanced",
+   "topic": "csma",
+   "prompt_file": "prompts/151.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_advanced/prompts/csma/151.txt",
+   "ns3_prompt": "Create a C++ program using ns-3 to simulate a bus topology with 3 nodes. All nodes are connected to a shared bus network using a CSMA (Carrier Sense Multiple Access) channel. Set up a UDP Echo server on node 2 and configure node 0 to send traffic to node 2 via the shared bus. Assign IP addresses and enable PCAP tracing to capture traffic. The simulation should run for 10 seconds.",
+   "target_prompt": "Create a C++ program using ns-3 to simulate a bus topology with 3 nodes. All nodes are connected to a shared bus network using a CSMA (Carrier Sense Multiple Access) channel. Set up a UDP Echo server on node 2 and configure node 0 to send traffic to node 2 via the shared bus. Assign IP addresses and enable PCAP tracing to capture traffic. The simulation should run for 10 seconds.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "195",
+   "difficulty": "advanced",
+   "topic": "tcp",
+   "prompt_file": "prompts/195.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_advanced/prompts/tcp/195.txt",
+   "ns3_prompt": "Simulate a wired network with a TCP bulk transfer between two nodes in ns-3. Create a point-to-point link between the nodes with configurable data rate and delay. Implement a TCP bulk send application that sends data from the client to the server. Track and log the number of bytes transmitted and the throughput during the simulation. Enable pcap tracing to capture packets transmitted over the link for detailed analysis.",
+   "target_prompt": "Simulate a wired network with a TCP bulk transfer between two nodes in ns-3. Create a point-to-point link between the nodes with configurable data rate and delay. Implement a TCP bulk send application that sends data from the client to the server. Track and log the number of bytes transmitted and the throughput during the simulation. Enable pcap tracing to capture packets transmitted over the link for detailed analysis.",
+   "mapping_notes": [
+    {
+     "category": "abstracted",
+     "note": "prompt asks for a TCP bulk send application with configurable rate and delay; no stop time or unbounded flag is given",
+     "assessment_rule": "a TCP bulk transfer from client to server that logs bytes sent and throughput; no timed stop is required"
+    }
+   ],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "152",
+   "difficulty": "advanced",
+   "topic": "csma",
+   "prompt_file": "prompts/152.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_advanced/prompts/csma/152.txt",
+   "ns3_prompt": "Create a C++ program using ns-3 to simulate a bus topology with 4 nodes. All nodes are connected to a shared bus network using a CSMA (Carrier Sense Multiple Access) channel. Set up a UDP Echo server on node 3 and configure node 0 to send traffic to node 3 via the shared bus. Assign IP addresses and enable PCAP tracing to capture traffic. The simulation should run for 10 seconds.",
+   "target_prompt": "Create a C++ program using ns-3 to simulate a bus topology with 4 nodes. All nodes are connected to a shared bus network using a CSMA (Carrier Sense Multiple Access) channel. Set up a UDP Echo server on node 3 and configure node 0 to send traffic to node 3 via the shared bus. Assign IP addresses and enable PCAP tracing to capture traffic. The simulation should run for 10 seconds.",
+   "mapping_notes": [],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  },
+  {
+   "case_id": "199",
+   "difficulty": "advanced",
+   "topic": "wan",
+   "prompt_file": "prompts/199.txt",
+   "source_ns3_classified_path": "ns3/simcode_classified_advanced/prompts/wan/199.txt",
+   "ns3_prompt": "Simulate a network with two point-to-point links connecting three routers (R1, R2, R3) and a LAN connected to one of the routers (R2). The simulation uses the TCP protocol to send traffic from a node in the LAN to a node connected to Router R3, passing through Router R2. The simulation collects data on packet transmission, reception, and throughput, and saves this information into an output file.",
+   "target_prompt": "Simulate a network with two point-to-point links connecting three routers (R1, R2, R3) and a LAN connected to one of the routers (R2). The simulation uses the TCP protocol to send traffic from a node in the LAN to a node connected to Router R3, passing through Router R2. The simulation collects data on packet transmission, reception, and throughput, and saves this information into an output file.",
+   "mapping_notes": [
+    {
+     "category": "ambiguity inherited",
+     "note": "original topology (3 routers, LAN at R2, destination behind R3) is under-specified; wording kept",
+     "assessment_rule": "any topology consistent with the description is accepted; exclude from strict topology scoring"
+    }
+   ],
+   "manual_status": "reviewed_by_first_author_and_two_independent_AI_reviews_no_blocking_issues"
+  }
+ ]
+}

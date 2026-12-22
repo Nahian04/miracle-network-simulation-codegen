@@ -1,0 +1,100 @@
+{
+  "common": {
+    "temperature": null,
+    "top_p": null,
+    "max_tokens": null,
+    "seed": 42,
+    "allow_fallbacks": false,
+    "generation_attempts": 1,
+    "transport_retries": 3
+  },
+  "models": {
+    "openai/gpt-5.4-nano-20260317": {
+      "backend": "openrouter",
+      "provider_order": [
+        "openai"
+      ],
+      "seed_field_name": "seed",
+      "payload": {}
+    },
+    "google/gemini-3.1-flash-lite-preview": {
+      "backend": "openrouter",
+      "provider_order": [
+        "google-ai-studio"
+      ],
+      "seed_field_name": "seed",
+      "payload": {}
+    },
+    "openai/gpt-4.1": {
+      "backend": "openrouter",
+      "provider_order": [
+        "openai"
+      ],
+      "seed_field_name": "seed",
+      "payload": {}
+    },
+    "Qwen/Qwen3-4B-Instruct-2507": {
+      "backend": "local_vllm",
+      "provider_order": null,
+      "seed_field_name": "seed",
+      "payload": {}
+    },
+    "qwen3-coder-next:latest": {
+      "backend": "local_openai_compatible",
+      "provider_order": null,
+      "seed_field_name": null,
+      "disable_common_seed": true,
+      "payload": {}
+    },
+    "llama33:latest": {
+      "backend": "local_openai_compatible",
+      "provider_order": null,
+      "seed_field_name": null,
+      "disable_common_seed": true,
+      "payload": {}
+    },
+    "deepseek-r1-32b:latest": {
+      "backend": "local_openai_compatible",
+      "provider_order": null,
+      "seed_field_name": null,
+      "disable_common_seed": true,
+      "payload": {}
+    },
+    "devstral-small-2:24b": {
+      "backend": "local_openai_compatible",
+      "provider_order": null,
+      "seed_field_name": null,
+      "disable_common_seed": true,
+      "payload": {}
+    }
+  },
+  "stages": {
+    "ir": {
+      "common": {
+        "temperature": 0.0
+      }
+    },
+    "coder": {
+      "common": {
+        "temperature": 0.0
+      }
+    },
+    "repair": {
+      "common": {
+        "temperature": 0.0
+      }
+    },
+    "parsed_error_postprocess": {
+      "common": {
+        "temperature": 0.0
+      }
+    },
+    "judge": {
+      "common": {
+        "temperature": 0.0
+      }
+    }
+  },
+  "strict_reproducibility_mode": true,
+  "save_llm_request_settings_log": true
+}

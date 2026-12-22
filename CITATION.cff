@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper below."
+title: "MIRACLE: A cross-framework retrieval-augmented pipeline for network simulation code generation with large language models"
+type: software
+license: CC-BY-NC-4.0
+authors:
+  - family-names: "Ibn Asad"
+    given-names: "Nahian"
+    orcid: "https://orcid.org/0009-0009-5850-6665"
+    affiliation: "School of Computing, Queen's University"
+  - family-names: "Ahmed"
+    given-names: "Tasnim"
+    orcid: "https://orcid.org/0000-0002-0799-1180"
+  - family-names: "Choudhury"
+    given-names: "Salimur"
+    orcid: "https://orcid.org/0000-0002-3187-112X"
+    affiliation: "School of Computing, Queen's University"
+preferred-citation:
+  type: article
+  title: "MIRACLE: A cross-framework retrieval-augmented pipeline for network simulation code generation with large language models"
+  authors:
+    - family-names: "Ibn Asad"
+      given-names: "Nahian"
+    - family-names: "Ahmed"
+      given-names: "Tasnim"
+    - family-names: "Choudhury"
+      given-names: "Salimur"

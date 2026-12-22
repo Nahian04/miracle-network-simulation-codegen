@@ -1,0 +1,20 @@
+{
+  "framework": "nspy",
+  "tagged": "python",
+  "pagesize": 12,
+  "max_chunks": 50,
+  "queries": [
+    "\"ns.py\" simulation",
+    "\"ns.py\" packet",
+    "\"ns.py\" network simulation",
+    "python packet network simulation",
+    "python discrete event network simulation",
+    "python packet queue simulation",
+    "python tcp udp simulation",
+    "python event scheduler packet",
+    "python flow queue packet simulation",
+    "python router packet forwarding simulation",
+    "python network traffic simulator",
+    "python simulation packet switch"
+  ]
+}

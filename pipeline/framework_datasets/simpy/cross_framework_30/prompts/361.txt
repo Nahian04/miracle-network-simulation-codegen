@@ -1,0 +1,1 @@
+Create a Python SimPy point-to-point network with two nodes. The first node, client, sends TCP packets to the second node, server. Use a 5 Mbps data rate and a 2 ms delay. The client sends packets at 0.1-second intervals, and the server runs from 1 second to 10 seconds. Assign IPs in the 10.1.1.0/24 range. Run the simulation for 10 seconds and print send and receive events.

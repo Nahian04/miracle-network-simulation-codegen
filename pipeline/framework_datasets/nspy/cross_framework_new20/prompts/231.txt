@@ -1,0 +1,1 @@
+Write a Python ns.py simulation where two nodes communicate using TCP over a point-to-point link. The client should send a small amount of data to the server using TCP. The server should log the reception. Keep the setup minimal and the simulation short.

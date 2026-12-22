@@ -1,0 +1,220 @@
+{
+  "dataset_name": "cross_framework_30",
+  "source_framework": "ns3",
+  "target_framework": "simpy",
+  "selection_policy": "Ten transferable task intents were selected from each simulation-code benchmark difficulty group. Original simulation-code benchmark case IDs are preserved as prompt filenames.",
+  "cases": [
+    {
+      "case_id": "254",
+      "difficulty": "introductory",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/p2p/254.txt",
+      "prompt_file": "prompts/254.txt"
+    },
+    {
+      "case_id": "266",
+      "difficulty": "introductory",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/p2p/266.txt",
+      "prompt_file": "prompts/266.txt"
+    },
+    {
+      "case_id": "268",
+      "difficulty": "introductory",
+      "topic": "lan",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/lan/268.txt",
+      "prompt_file": "prompts/268.txt"
+    },
+    {
+      "case_id": "271",
+      "difficulty": "introductory",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/p2p/271.txt",
+      "prompt_file": "prompts/271.txt"
+    },
+    {
+      "case_id": "293",
+      "difficulty": "introductory",
+      "topic": "tcp",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/tcp/293.txt",
+      "prompt_file": "prompts/293.txt"
+    },
+    {
+      "case_id": "312",
+      "difficulty": "introductory",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/p2p/312.txt",
+      "prompt_file": "prompts/312.txt"
+    },
+    {
+      "case_id": "325",
+      "difficulty": "introductory",
+      "topic": "tcp",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/tcp/325.txt",
+      "prompt_file": "prompts/325.txt"
+    },
+    {
+      "case_id": "329",
+      "difficulty": "introductory",
+      "topic": "tcp",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/tcp/329.txt",
+      "prompt_file": "prompts/329.txt"
+    },
+    {
+      "case_id": "363",
+      "difficulty": "introductory",
+      "topic": "nodes",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/nodes/363.txt",
+      "prompt_file": "prompts/363.txt"
+    },
+    {
+      "case_id": "397",
+      "difficulty": "introductory",
+      "topic": "ip",
+      "source_prompt_path": "ns3/ns3_introductory/prompts/ip/397.txt",
+      "prompt_file": "prompts/397.txt"
+    },
+    {
+      "case_id": "323",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/p2p/323.txt",
+      "prompt_file": "prompts/323.txt"
+    },
+    {
+      "case_id": "339",
+      "difficulty": "intermediate",
+      "topic": "tcp",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/tcp/339.txt",
+      "prompt_file": "prompts/339.txt"
+    },
+    {
+      "case_id": "343",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/p2p/343.txt",
+      "prompt_file": "prompts/343.txt"
+    },
+    {
+      "case_id": "345",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/p2p/345.txt",
+      "prompt_file": "prompts/345.txt"
+    },
+    {
+      "case_id": "350",
+      "difficulty": "intermediate",
+      "topic": "tcp",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/tcp/350.txt",
+      "prompt_file": "prompts/350.txt"
+    },
+    {
+      "case_id": "352",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/p2p/352.txt",
+      "prompt_file": "prompts/352.txt"
+    },
+    {
+      "case_id": "356",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/p2p/356.txt",
+      "prompt_file": "prompts/356.txt"
+    },
+    {
+      "case_id": "361",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/p2p/361.txt",
+      "prompt_file": "prompts/361.txt"
+    },
+    {
+      "case_id": "379",
+      "difficulty": "intermediate",
+      "topic": "p2p",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/p2p/379.txt",
+      "prompt_file": "prompts/379.txt"
+    },
+    {
+      "case_id": "394",
+      "difficulty": "intermediate",
+      "topic": "tcp",
+      "source_prompt_path": "ns3/ns3_intermediate/prompts/tcp/394.txt",
+      "prompt_file": "prompts/394.txt"
+    },
+    {
+      "case_id": "7",
+      "difficulty": "advanced",
+      "topic": "topology",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/topology/7.txt",
+      "prompt_file": "prompts/7.txt"
+    },
+    {
+      "case_id": "11",
+      "difficulty": "advanced",
+      "topic": "csma",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/csma/11.txt",
+      "prompt_file": "prompts/11.txt"
+    },
+    {
+      "case_id": "131",
+      "difficulty": "advanced",
+      "topic": "protocols",
+      "source_framework": "ns3",
+      "target_framework": "simpy",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/protocols/131.txt",
+      "prompt_file": "prompts/131.txt"
+    },
+    {
+      "case_id": "136",
+      "difficulty": "advanced",
+      "topic": "udp",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/udp/136.txt",
+      "prompt_file": "prompts/136.txt"
+    },
+    {
+      "case_id": "137",
+      "difficulty": "advanced",
+      "topic": "udp",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/udp/137.txt",
+      "prompt_file": "prompts/137.txt"
+    },
+    {
+      "case_id": "138",
+      "difficulty": "advanced",
+      "topic": "udp",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/udp/138.txt",
+      "prompt_file": "prompts/138.txt"
+    },
+    {
+      "case_id": "139",
+      "difficulty": "advanced",
+      "topic": "udp",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/udp/139.txt",
+      "prompt_file": "prompts/139.txt"
+    },
+    {
+      "case_id": "141",
+      "difficulty": "advanced",
+      "topic": "topology",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/topology/141.txt",
+      "prompt_file": "prompts/141.txt"
+    },
+    {
+      "case_id": "142",
+      "difficulty": "advanced",
+      "topic": "topology",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/topology/142.txt",
+      "prompt_file": "prompts/142.txt"
+    },
+    {
+      "case_id": "143",
+      "difficulty": "advanced",
+      "topic": "topology",
+      "source_prompt_path": "ns3/ns3_advanced/prompts/topology/143.txt",
+      "prompt_file": "prompts/143.txt"
+    }
+  ]
+}
